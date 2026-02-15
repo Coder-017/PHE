@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IB MYP PHE ePortfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home">MYP PHE ePortfolio</a>
+      <button class="menu-toggle" type="button" data-menu-toggle>Menu</button>
+      <nav class="nav-links" data-nav>
+        <a href="#home">Overview</a>
+        <a href="#task1">Task 1 (A)</a>
+        <a href="#task2">Task 2 (B)</a>
+        <a href="#task3">Task 3 (C)</a>
+        <a href="#task4">Task 4 (D)</a>
+        <a href="#fitness">Fitness Tracking</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="container">
+    <section class="hero section-card">
+      <h1>IB MYP Physical and Health Education ePortfolio</h1>
+      <p>
+        This ePortfolio is structured around four tasks aligned to the MYP PHE assessment criteria.
+        Task 1 addresses Criterion A (Knowing and Understanding), Task 2 addresses Criterion B (Planning for Performance),
+        Task 3 addresses Criterion C (Applying and Performing), and Task 4 addresses Criterion D (Reflecting and Improving Performance).
+      </p>
+      <p>
+        Use each section to document knowledge, planning, performance evidence, and reflective analysis in a clear,
+        criterion-based format.
+      </p>
+    </section>
+
+    <section id="task1" class="section-card">
+      <h2>Task 1 — Criterion A: Knowing and Understanding</h2>
+      <p>
+        Criterion A focuses on demonstrating factual, conceptual, and procedural knowledge in physical and health education.
+        Responses should use accurate terminology and explain how knowledge supports effective participation and decision-making.
+      </p>
+
+      <div class="grid two-col">
+        <article class="panel">
+          <h3>Knowledge Focus</h3>
+          <ul>
+            <li><strong>Factual knowledge:</strong> rules, scoring systems, safety protocols, body systems, and training principles.</li>
+            <li><strong>Conceptual knowledge:</strong> strategy, movement concepts, principles of play, and health relationships.</li>
+            <li><strong>Procedural knowledge:</strong> how to execute skills, apply tactics, warm up effectively, and adapt performance.</li>
+          </ul>
+        </article>
+
+        <article class="panel">
+          <h3>Guiding Questions</h3>
+          <ul>
+            <li>What key rules govern this activity, and why do they matter?</li>
+            <li>Which strategies are most effective in different game or performance contexts?</li>
+            <li>How do health concepts such as overload, recovery, and nutrition influence outcomes?</li>
+            <li>What terminology best describes movement quality and tactical decisions?</li>
+          </ul>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>Written Response Area</h3>
+        <label for="task1-response" class="label">Explain your understanding using PHE terminology and specific examples.</label>
+        <textarea id="task1-response" class="text-area" rows="10" placeholder="Write your Criterion A response here..."></textarea>
+      </article>
+    </section>
+
+    <section id="task2" class="section-card">
+      <h2>Task 2 — Criterion B: Planning for Performance</h2>
+      <p>
+        Criterion B requires purposeful planning for improved performance. Planning should include measurable goals,
+        clear methods, and practical organization of training variables.
+      </p>
+
+      <article class="panel">
+        <h3>SMART Goal Planner</h3>
+        <div class="grid two-col form-grid">
+          <label>Specific
+            <input id="goal-specific" type="text" placeholder="What exact performance outcome are you targeting?">
+          </label>
+          <label>Measurable
+            <input id="goal-measurable" type="text" placeholder="How will progress be measured?">
+          </label>
+          <label>Achievable
+            <input id="goal-achievable" type="text" placeholder="Why is this goal realistic now?">
+          </label>
+          <label>Relevant
+            <input id="goal-relevant" type="text" placeholder="How does this connect to your PHE objectives?">
+          </label>
+          <label>Time-Bound
+            <input id="goal-timebound" type="text" placeholder="By when will this be achieved?">
+          </label>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn" data-save-goal>Save Goals</button>
+          <button type="button" class="btn btn-secondary" data-clear-goal>Clear Goals</button>
+          <span class="status" data-goal-status></span>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h3>Training Plan (FITT)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Session Focus</th>
+                <th>Frequency</th>
+                <th>Intensity</th>
+                <th>Duration</th>
+                <th>Type</th>
+              </tr>
+            </thead>
+            <tbody id="fitt-body">
+              <tr>
+                <td><input type="text" placeholder="Skill development"></td>
+                <td><input type="text" placeholder="3x/week"></td>
+                <td><input type="text" placeholder="Moderate"></td>
+                <td><input type="text" placeholder="45 min"></td>
+                <td><input type="text" placeholder="Interval training"></td>
+              </tr>
+              <tr>
+                <td><input type="text" placeholder="Game strategy"></td>
+                <td><input type="text" placeholder="2x/week"></td>
+                <td><input type="text" placeholder="High"></td>
+                <td><input type="text" placeholder="60 min"></td>
+                <td><input type="text" placeholder="Small-sided games"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h3>Planning Checklist</h3>
+        <div class="checklist">
+          <label><input type="checkbox"> Goal aligns with Criterion C performance demands</label>
+          <label><input type="checkbox"> Training plan includes progression over time</label>
+          <label><input type="checkbox"> Safety and recovery are included</label>
+          <label><input type="checkbox"> Success indicators are measurable</label>
+          <label><input type="checkbox"> Plan is realistic for available schedule</label>
+        </div>
+      </article>
+    </section>
+
+    <section id="task3" class="section-card">
+      <h2>Task 3 — Criterion C: Applying and Performing</h2>
+      <p>
+        Criterion C assesses the quality of application in practical contexts. Evidence should show how skills,
+        tactics, and decision-making are performed in authentic settings.
+      </p>
+
+      <article class="panel">
+        <h3>Performance Log</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Activity</th>
+                <th>Role</th>
+                <th>Statistics</th>
+                <th>Outcome</th>
+              </tr>
+            </thead>
+            <tbody id="performance-body"></tbody>
+          </table>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn" data-add-performance>+ Add Performance Entry</button>
+          <button type="button" class="btn btn-secondary" data-save-performance>Save Performance Log</button>
+          <span class="status" data-performance-status></span>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h3>Performance Analysis</h3>
+        <label for="task3-analysis" class="label">Analyze skill execution, tactical decisions, and consistency under pressure.</label>
+        <textarea id="task3-analysis" class="text-area" rows="9" placeholder="Write your Criterion C analysis here..."></textarea>
+      </article>
+    </section>
+
+    <section id="task4" class="section-card">
+      <h2>Task 4 — Criterion D: Reflecting and Improving Performance</h2>
+      <p>
+        Criterion D emphasizes evidence-based reflection. Students evaluate progress toward goals, identify strengths
+        and weaknesses, and propose realistic next steps for continued development.
+      </p>
+
+      <article class="panel">
+        <h3>Reflection Prompts</h3>
+        <div class="prompt-list">
+          <label class="label" for="reflect-progress">How much progress was made toward your SMART goal and what evidence supports this?</label>
+          <textarea id="reflect-progress" class="text-area" rows="4" placeholder="Progress reflection..."></textarea>
+
+          <label class="label" for="reflect-strengths">What are your current strengths in performance and why?</label>
+          <textarea id="reflect-strengths" class="text-area" rows="4" placeholder="Strengths reflection..."></textarea>
+
+          <label class="label" for="reflect-weaknesses">What weaknesses limited performance and what caused them?</label>
+          <textarea id="reflect-weaknesses" class="text-area" rows="4" placeholder="Weaknesses reflection..."></textarea>
+
+          <label class="label" for="reflect-improve">What specific improvements will you prioritize next?</label>
+          <textarea id="reflect-improve" class="text-area" rows="4" placeholder="Improvement reflection..."></textarea>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h3>Self-Assessment Rubric (0-8)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Criterion</th>
+                <th>Descriptor Focus</th>
+                <th>Your Score (0-8)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>A: Knowing & Understanding</td>
+                <td>Accuracy and depth of PHE knowledge and terminology</td>
+                <td><input class="score-input" type="number" min="0" max="8" step="1"></td>
+              </tr>
+              <tr>
+                <td>B: Planning for Performance</td>
+                <td>Quality and feasibility of goals and planning decisions</td>
+                <td><input class="score-input" type="number" min="0" max="8" step="1"></td>
+              </tr>
+              <tr>
+                <td>C: Applying & Performing</td>
+                <td>Execution of skills, strategies, and role effectiveness</td>
+                <td><input class="score-input" type="number" min="0" max="8" step="1"></td>
+              </tr>
+              <tr>
+                <td>D: Reflecting & Improving</td>
+                <td>Depth of evaluation and quality of improvement planning</td>
+                <td><input class="score-input" type="number" min="0" max="8" step="1"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <section id="fitness" class="section-card">
+      <h2>Fitness Tracking</h2>
+      <p>
+        Record fitness data over time to monitor progress and support criterion-based evaluation.
+      </p>
+
+      <article class="panel">
+        <h3>Editable Fitness Data Table</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Beep Test Score</th>
+                <th>20m Sprint Time (s)</th>
+                <th>Endurance Run Time (min)</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody id="fitness-body"></tbody>
+          </table>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn" data-add-fitness>+ Add Fitness Entry</button>
+          <button type="button" class="btn btn-secondary" data-save-fitness>Save Fitness Data</button>
+          <span class="status" data-fitness-status></span>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h3>Progress Chart (Beep Test Over Time)</h3>
+        <canvas id="fitness-chart" width="900" height="320" aria-label="Beep test progress chart" role="img"></canvas>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    &copy; 2026 IB MYP PHE ePortfolio. Client-side static website.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
